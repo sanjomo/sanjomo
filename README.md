@@ -100,7 +100,7 @@ I'm always interested in discussions about:
 
 
 ## 📊 GitHub Stats
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=sanjomo)](https://github.com/stats-organization/github-stats-extended)
+[![Santhosh's GitHub stats](https://github-stats-extended.vercel.app/api?username=sanjomo&role=OWNER,ORGANIZATION_MEMBER&show_icons=true)]([https://github.com/stats-organization/github-stats-extended](https://github-stats-extended.vercel.app/api?username=sanjomo&role=OWNER,ORGANIZATION_MEMBER&show_icons=true))
 
 
 ## 🏆 GitHub Trophies
