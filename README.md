@@ -1,6 +1,12 @@
 # Hi there 👋 I'm Santhosh Mohan
 ![](https://komarev.com/ghpvc/?username=sanjomo)
 
+## 📊 GitHub Stats
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=sanjomo&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show_icons=true&rank_icon=percentile)
+
+## 🏆 GitHub Trophies
+![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=sanjomo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7)
+
 I'm a Java backend engineer and open source developer focused on building high-performance networking software.
 
 My primary interests are:
@@ -99,9 +105,4 @@ I'm always interested in discussions about:
 ⭐ If you find any of my projects useful, consider giving them a star. It helps others discover them and motivates continued development.
 
 
-## 📊 GitHub Stats
-[![Santhosh's GitHub stats](https://github-stats-extended.vercel.app/api?username=sanjomo&role=OWNER,ORGANIZATION_MEMBER&show_icons=true)]([https://github.com/stats-organization/github-stats-extended](https://github-stats-extended.vercel.app/api?username=sanjomo&role=OWNER,ORGANIZATION_MEMBER&show_icons=true))
 
-
-## 🏆 GitHub Trophies
-![trophy](https://github-profile-trophy.vercel.app/?username=sanjomo&theme=tokyonight)
